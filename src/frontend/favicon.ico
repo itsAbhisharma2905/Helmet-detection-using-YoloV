@@ -1,0 +1,7 @@
+# Creates a tiny 1x1 transparent favicon at:
+# D:\ALL PROJECTS\MINI PROJECT AND BUSS IDEA\helmet-system\src\frontend\favicon.ico
+$base64 = "R0lGODlhAQABAPAAAP///wAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw=="
+[IO.File]::WriteAllBytes(
+    "D:\ALL PROJECTS\MINI PROJECT AND BUSS IDEA\helmet-system\src\frontend\favicon.ico",
+    [Convert]::FromBase64String($base64)
+)

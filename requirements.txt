@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+opencv-python
+ultralytics
+numpy
+pillow
+python-dotenv
+playsound==1.2.2
+plyer
+twilio
+pyttsx3
+easyocr

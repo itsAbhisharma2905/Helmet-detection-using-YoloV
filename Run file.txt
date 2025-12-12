@@ -1,0 +1,4 @@
+run code- uvicorn src.inference.app:app --reload
+browser-
+
+Open http://localhost:8000/static/index.html OR http://localhost:8000/stream?source=0&skip=2
